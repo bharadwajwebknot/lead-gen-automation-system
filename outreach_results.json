@@ -1,0 +1,248 @@
+[
+  {
+    "company": {
+      "id": "57c4ace7a6da9867ee5599e7",
+      "name": "Google",
+      "website_url": "http://www.google.com",
+      "blog_url": null,
+      "angellist_url": "http://angel.co/category-five",
+      "linkedin_url": "http://www.linkedin.com/company/google",
+      "twitter_url": "http://twitter.com/Cat5BoatShoes.com",
+      "facebook_url": "https://facebook.com/Google",
+      "primary_phone": {
+        "number": "+1 650-253-0000",
+        "source": "Owler",
+        "sanitized_number": "+16502530000"
+      },
+      "languages": [],
+      "alexa_ranking": 9,
+      "phone": "+1 650-253-0000",
+      "linkedin_uid": "1441",
+      "founded_year": 1998,
+      "publicly_traded_symbol": "GOOG",
+      "publicly_traded_exchange": "nasdaq",
+      "logo_url": "https://zenprospect-production.s3.amazonaws.com/uploads/pictures/68e4f2c0a8d2030001c4500d/picture",
+      "crunchbase_url": null,
+      "primary_domain": "google.com",
+      "sic_codes": [
+        "7375"
+      ],
+      "naics_codes": [
+        "519"
+      ],
+      "sanitized_phone": "+16502530000",
+      "owned_by_organization_id": "57c4a824a6da98411e7df3eb",
+      "owned_by_organization": {
+        "id": "57c4a824a6da98411e7df3eb",
+        "name": "Alphabet Inc.",
+        "website_url": "http://www.abc.xyz"
+      },
+      "organization_revenue_printed": "307.4B",
+      "organization_revenue": 307394000000.0,
+      "intent_strength": null,
+      "show_intent": true,
+      "has_intent_signal_account": false,
+      "intent_signal_account": null,
+      "organization_headcount_six_month_growth": 0.04821924688819476,
+      "organization_headcount_twelve_month_growth": 0.08358821668194615,
+      "organization_headcount_twenty_four_month_growth": 0.1177391144251128
+    },
+    "website_text": "Google Search Images Maps Play YouTube News Gmail Drive More » Web History | Settings | Sign in Advanced search Google offered in: हिन्दी বাংলা తెలుగు मराठी தமிழ் ગુજરાતી ಕನ್ನಡ മലയാളം ਪੰਜਾਬੀ Advertising Business Solutions About Google Google.co.in © 2025 - Privacy - Terms",
+    "personalized_message": "Subject: Empower Your Innovation with our Cutting-Edge Computer Hardware\n\nDear Google Team,\n\nI hope this message finds you well! As a leader in technology and innovation, we understand that Google’s dynamic environment relies on state-of-the-art hardware to support your extensive operations and ambitious projects.\n\nAt [Your Company Name], we specialize in high-performance computer hardware solutions designed to streamline processing, enhance data management, and improve overall system efficiency. Given your incredible growth in the tech landscape and ongoing expansion, our top-of-the-line servers and specialized workstations could significantly boost your development efforts and data analytics capabilities.\n\nImagine equ"
+  },
+  {
+    "company": {
+      "id": "5f2a39cb77a7440112460cf5",
+      "name": "Amazon",
+      "website_url": "http://www.amazon.com",
+      "blog_url": null,
+      "angellist_url": null,
+      "linkedin_url": "http://www.linkedin.com/company/amazon",
+      "twitter_url": "https://twitter.com/amazon",
+      "facebook_url": "https://facebook.com/Amazon/",
+      "primary_phone": {
+        "number": "+1 206-266-1000",
+        "source": "Owler",
+        "sanitized_number": "+12062661000"
+      },
+      "languages": [],
+      "alexa_ranking": 18,
+      "phone": "+1 206-266-1000",
+      "linkedin_uid": "1586",
+      "founded_year": 1994,
+      "publicly_traded_symbol": "AMZN",
+      "publicly_traded_exchange": "nasdaq",
+      "logo_url": "https://zenprospect-production.s3.amazonaws.com/uploads/pictures/68fc04fc2b06bd0001e749d9/picture",
+      "crunchbase_url": null,
+      "primary_domain": "amazon.com",
+      "sic_codes": [
+        "5961"
+      ],
+      "sanitized_phone": "+12062661000",
+      "market_cap": "2428.8B",
+      "owned_by_organization_id": null,
+      "organization_revenue_printed": "650.3B",
+      "organization_revenue": 650313000000.0,
+      "intent_strength": null,
+      "show_intent": true,
+      "has_intent_signal_account": false,
+      "intent_signal_account": null,
+      "organization_headcount_six_month_growth": 0.02567834835168162,
+      "organization_headcount_twelve_month_growth": 0.04164179448618986,
+      "organization_headcount_twenty_four_month_growth": 0.08153911632484771
+    },
+    "website_text": "Sorry! Something went wrong!",
+    "personalized_message": "Subject: Elevate Your Operations with Our Cutting-Edge Computer Hardware\n\nHi Amazon Team,\n\nI hope this message finds you well. As a leader in innovation and technology, Amazon continues to push the envelope in delivering exceptional experiences to millions of customers worldwide. To support your ambitious growth and operational efficiency, we specialize in providing high-performance computer hardware tailored to meet the demands of your expansive infrastructure.\n\nWhether it's enhancing data processing capabilities for your cloud services or upgrading hardware for your fulfillment centers, our solutions are designed to maximize speed, reliability, and scalability. With a proven track record of serving highly dynamic environments, we"
+  },
+  {
+    "company": {
+      "id": "5fca408962ba9b00f6d3c961",
+      "name": "LinkedIn",
+      "website_url": "http://www.linkedin.com",
+      "blog_url": null,
+      "angellist_url": "http://angel.co/aupportunities",
+      "linkedin_url": "http://www.linkedin.com/company/linkedin",
+      "twitter_url": "https://twitter.com/LinkedIn",
+      "facebook_url": "https://facebook.com/LinkedIn",
+      "primary_phone": {
+        "number": "+1 650-687-3600",
+        "source": "Owler",
+        "sanitized_number": "+16506873600"
+      },
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "alexa_ranking": 20,
+      "phone": "+1 650-687-3600",
+      "linkedin_uid": "1337",
+      "founded_year": 2002,
+      "publicly_traded_symbol": "LNKD",
+      "publicly_traded_exchange": "nyse",
+      "logo_url": "https://zenprospect-production.s3.amazonaws.com/uploads/pictures/68f03817c8aaec0001c56050/picture",
+      "crunchbase_url": null,
+      "primary_domain": "linkedin.com",
+      "sic_codes": [
+        "7375"
+      ],
+      "naics_codes": [
+        "519"
+      ],
+      "sanitized_phone": "+16506873600",
+      "owned_by_organization_id": "62337760d02af100a5ca2468",
+      "owned_by_organization": {
+        "id": "62337760d02af100a5ca2468",
+        "name": "Microsoft",
+        "website_url": "http://www.microsoft.com"
+      },
+      "organization_revenue_printed": "17.8B",
+      "organization_revenue": 17812000000.0,
+      "intent_strength": null,
+      "show_intent": true,
+      "has_intent_signal_account": false,
+      "intent_signal_account": null,
+      "organization_headcount_six_month_growth": 0.03759244882114984,
+      "organization_headcount_twelve_month_growth": 0.08239556692242114,
+      "organization_headcount_twenty_four_month_growth": 0.1711557974356609
+    },
+    "website_text": "LinkedIn: Log In or Sign Up Skip to main content Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . LinkedIn Top Content People Learning Jobs Games Sign in Join now Grow your professional network and discover jobs and career tips Sign in with email By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . New to LinkedIn? Join now Explore top LinkedIn content Discover relevant posts and expert insights — curated by topic and in one place. Career Productivity Finance Soft Skills & Emotional Intelligence Project Management Education Technology Leadership Ecommerce Show all Find the right job or internship for you Engineering Business Development Finance Administrative Assistant Retail Associate Customer Service Operations Information Technology Marketing Human Resources Healthcare Service Sales Program and Project Management Accounting Arts and Design Community and Social Services Consulting Education Entrepreneurship Legal Media and Communications Military and Protective Services Product Management Purchasing Quality Assurance Real Estate Research Support Administrative Show more Show less Post your job for millions of people to see Post a job Discover the best software tools Connect with buyers who have first-hand experience to find the best products for you. E-Commerce Platforms CRM Software Human Resources Management Systems Recruiting Software Sales Intelligence Software Project Management Software Help Desk Software Social Networking Software Desktop Publishing Software Show all Keep your mind sharp with games Take a break and reconnect with your network through quick daily games. Zip Mini Sudoku Queens Tango Pinpoint Crossclimb No more previous content Let the right people know you’re open to work With the Open To Work feature, you can privately tell recruiters or publicly share with the LinkedIn community that you are looking for new job opportunities. Conversations today could lead to opportunity tomorrow Sending messages to people you know is a great way to strengthen relationships as you take the next step in your career. Stay up to date on your industry From live videos, to stories, to newsletters and more, LinkedIn is full of ways to stay up to date on the latest discussions in your industry. No more next content Connect with people who can help Find people you know Learn the skills you need to succeed Choose a topic to learn about Artificial Intelligence for Business 860+ courses Business Analysis and Strategy 1,910+ course Business Software and Tools 3,300+ courses Career Development 690+ courses Customer Service 310+ courses Diversity, Equity, and Inclusion (DEI) 370+ courses Finance and Accounting 360+ courses Human Resources 780+ courses Leadership and Management 2,530+ courses Marketing 1,190+ course Professional Development 2,430+ courses Project Management 720+ courses Sales 370+ courses Small Business and Entrepreneurship 410+ courses Training and Education 350+ courses AEC 1,530+ course Animation and Illustration 1,860+ course Audio and Music 430+ courses Graphic Design 1,130+ course Motion Graphics and VFX 930+ courses Photography 1,260+ course Product and Manufacturing 1,540+ course User Experience 700+ courses Video 720+ courses Visualization and Real-Time 1,360+ course Web Design 580+ courses Artificial Intelligence (AI) 1,100+ course Cloud Computing 1,810+ course Cybersecurity 1,320+ course Data Science 1,850+ course Database Management 600+ courses DevOps 610+ courses Hardware 110+ courses IT Help Desk 430+ courses Mobile Development 510+ courses Network and System Administration 1,340+ course Software Development 3,550+ courses Web Development 2,150+ courses Who is LinkedIn for? Anyone looking to navigate their professional life. Find a coworker or classmate Find a new job Find a course or training In it to chase my dream Check out Gayatri’s story of finding a new job on LinkedIn Join your colleagues, classmates, and friends on LinkedIn Get started General Sign Up Help Center About Press Blog Careers Developers Browse LinkedIn Learning Jobs Games Mobile Services Products Top Companies Hub Business Solutions Talent Marketing Sales Learning Directories Members Jobs Companies Featured Learning Posts Articles Schools News News Letters Services Products Advice People Search LinkedIn © 2025 About Accessibility User Agreement Privacy Policy Cookie Policy Copyright Policy Brand Policy Guest Controls Community Guidelines العربية (Arabic) বাংলা (Bangla) Čeština (Czech) Dansk (Danish) Deutsch (German) Ελληνικά (Greek) English (English) Español (Spanish) فارسی (Persian) Suomi (Finnish) Français (French) हिंदी (Hindi) Magyar (Hungarian) Bahasa Indonesia (Indonesian) Italiano (Italian) עברית (Hebrew) 日本語 (Japanese) 한국어 (Korean) मराठी (Marathi) Bahasa Malaysia (Malay) Nederlands (Dutch) Norsk (Norwegian) ਪੰਜਾਬੀ (Punjabi) Polski (Polish) Português (Portuguese) Română (Romanian) Русский (Russian) Svenska (Swedish) తెలుగు (Telugu) ภาษาไทย (Thai) Tagalog (Tagalog) Türkçe (Turkish) Українська (Ukrainian) Tiếng Việt (Vietnamese) 简体中文 (Chinese (Simplified)) 正體中文 (Chinese (Traditional)) Language",
+    "personalized_message": "Subject: Enhance Your Infrastructure with Cutting-Edge Computer Hardware\n\nDear LinkedIn Team,\n\nI hope this message finds you well! As a leader in professional networking and career development, we understand the importance of having a robust technological infrastructure that supports seamless connectivity and collaborative efforts across your diverse global workforce.\n\nAt [Your Company Name], we specialize in providing state-of-the-art computer hardware designed to optimize performance, enhance productivity, and ensure security across all your operations. As LinkedIn continues to expand its reach, investing in high-performing hardware can greatly facilitate the following:\n\n1. **Enhanced Performance**: Our advanced computing"
+  },
+  {
+    "company": {
+      "id": "62337760d02af100a5ca2468",
+      "name": "Microsoft",
+      "website_url": "http://www.microsoft.com",
+      "blog_url": null,
+      "angellist_url": null,
+      "linkedin_url": "http://www.linkedin.com/company/microsoft",
+      "twitter_url": "https://twitter.com/microsoft",
+      "facebook_url": "https://facebook.com/Microsoft",
+      "primary_phone": {
+        "number": "+1 800-642-7676",
+        "source": "Scraped",
+        "sanitized_number": "+18006427676"
+      },
+      "languages": [
+        "English"
+      ],
+      "alexa_ranking": 32,
+      "phone": "+1 800-642-7676",
+      "linkedin_uid": "1035",
+      "founded_year": 1975,
+      "publicly_traded_symbol": "MSFT",
+      "publicly_traded_exchange": "nasdaq",
+      "logo_url": "https://zenprospect-production.s3.amazonaws.com/uploads/pictures/68f0755d43d6f20001c62e8f/picture",
+      "crunchbase_url": null,
+      "primary_domain": "microsoft.com",
+      "sic_codes": [
+        "3571"
+      ],
+      "naics_codes": [
+        "54151"
+      ],
+      "sanitized_phone": "+18006427676",
+      "market_cap": "3883.1B",
+      "owned_by_organization_id": null,
+      "organization_revenue_printed": "270B",
+      "organization_revenue": 270010000000.0,
+      "intent_strength": null,
+      "show_intent": true,
+      "has_intent_signal_account": false,
+      "intent_signal_account": null,
+      "organization_headcount_six_month_growth": 0.01589000455341342,
+      "organization_headcount_twelve_month_growth": 0.04527166379281198,
+      "organization_headcount_twenty_four_month_growth": 0.1369460716068192
+    },
+    "website_text": "Your request has been blocked. This could be\r\n                        due to several reasons. Skip\r\n                                                                to main content Microsoft Microsoft 365 Teams Copilot Windows Surface Xbox Deals Small Business Support More All\r\n                                                                                                                                                Microsoft Office Windows Surface Xbox Deals Support Software Windows\r\n                                                                                                                                                                        Apps OneDrive Outlook Skype OneNote Microsoft\r\n                                                                                                                                                                        Teams Microsoft\r\n                                                                                                                                                                        Edge PCs\r\n                                                                                                                                                        &\r\n                                                                                                                                                        Devices Computers Shop\r\n                                                                                                                                                                        Xbox Accessories VR\r\n                                                                                                                                                                        &\r\n                                                                                                                                                                        mixed\r\n                                                                                                                                                                        reality Phones Entertainment Xbox\r\n                                                                                                                                                                        Game\r\n                                                                                                                                                                        Pass\r\n                                                                                                                                                                        Ultimate Xbox\r\n                                                                                                                                                                        Live\r\n                                                                                                                                                                        Gold Xbox\r\n                                                                                                                                                                        games PC\r\n                                                                                                                                                                        games Windows\r\n                                                                                                                                                                        digital\r\n                                                                                                                                                                        games Movies\r\n                                                                                                                                                                        &\r\n                                                                                                                                                                        TV Business Microsoft\r\n                                                                                                                                                                        Azure Microsoft\r\n                                                                                                                                                                        Dynamics\r\n                                                                                                                                                                        365 Microsoft\r\n                                                                                                                                                                        365 Microsoft\r\n                                                                                                                                                                        Industry Data\r\n                                                                                                                                                                        platform Microsoft\r\n                                                                                                                                                                        Advertising Licensing Shop\r\n                                                                                                                                                                        Business Developer\r\n                                                                                                                                                        &\r\n                                                                                                                                                        IT .NET Visual\r\n                                                                                                                                                                        Studio Windows\r\n                                                                                                                                                                        Server Windows\r\n                                                                                                                                                                        Dev\r\n                                                                                                                                                                        Center Docs Other Microsoft\r\n                                                                                                                                                                        Rewards Free\r\n                                                                                                                                                                        downloads\r\n                                                                                                                                                                        &\r\n                                                                                                                                                                        security Education Store\r\n                                                                                                                                                                        locations Gift\r\n                                                                                                                                                                        cards View\r\n                                                                                                                                                        Sitemap Search Search\r\n                                                                                                                Microsoft.com Cancel Your current User-Agent string appears to be from an automated process, if this is incorrect, please click this link: United States English Microsoft Homepage What's\r\n                                                                                                new Surface Laptop Studio 2 Surface Laptop Go\r\n                                                                                                                3 Surface\r\n                                                                                                                Pro\r\n                                                                                                                9 Surface Laptop 5 Microsoft Copilot Copilot in Windows Microsoft 365 Windows 11 apps Microsoft\r\n                                                                                                Store Account\r\n                                                                                                                profile Download\r\n                                                                                                                Center Microsoft\r\n                                                                                                                Store\r\n                                                                                                                support Returns Order\r\n                                                                                                                tracking Certified Refurbished Microsoft Store Promise Flexible Payments Education Microsoft\r\n                                                                                                                in\r\n                                                                                                                education Devices for education Microsoft Teams for Education Microsoft 365 Education How to buy for your school Educator training and development Deals for students and parents Azure for students Business Microsoft Cloud Microsoft Security Dynamics 365 Microsoft 365 Microsoft Power Platform Microsoft Teams Copilot for Microsoft 365 Small Business Developer & IT Azure Developer Center Documentation Microsoft Learn Microsoft Tech Community Azure Marketplace AppSource Visual Studio Company Careers About\r\n                                                                                                                Microsoft Company\r\n                                                                                                                news Privacy\r\n                                                                                                                at\r\n                                                                                                                Microsoft Investors Diversity\r\n                                                                                                                and\r\n                                                                                                                inclusion Accessibility Sustainability English\r\n                                                                                (United\r\n                                                                                States) Sitemap Contact\r\n                                                                                                        Microsoft Privacy Terms\r\n                                                                                                        of\r\n                                                                                                        use Trademarks Safety\r\n                                                                                                        &\r\n                                                                                                        eco Recycling About\r\n                                                                                                        our\r\n                                                                                                        ads Â©\r\n                                                                                                Microsoft\r\n                                                                                                2024.303",
+    "personalized_message": "Subject: Elevate Your Performance with Our Cutting-Edge Computer Hardware Solutions\n\nHi Microsoft Team,\n\nI hope this message finds you well! My name is [Your Name], and I specialize in providing advanced computer hardware solutions that can elevate operational efficiency and enhance user experience.\n\nGiven Microsoft’s commitment to innovation and excellence since 1975, we understand the critical need for high-performance hardware to support your diverse range of products—from the dynamic Microsoft 365 and Teams to the industry-leading Surface devices and Xbox.\n\nOur latest offerings include:\n\n1. **High-Performance Workstations**: Designed for developers and data-heavy"
+  },
+  {
+    "company": {
+      "id": "54a1215e69702d77c2eee302",
+      "name": "TED Conferences",
+      "website_url": "http://www.ted.com",
+      "blog_url": null,
+      "angellist_url": "http://angel.co/ted",
+      "linkedin_url": "http://www.linkedin.com/company/ted-conferences",
+      "twitter_url": "http://twitter.com/TEDNews",
+      "facebook_url": "https://www.facebook.com/TED",
+      "primary_phone": {
+        "number": "+1 212-346-9333",
+        "source": "Owler",
+        "sanitized_number": "+12123469333"
+      },
+      "languages": [
+        "English"
+      ],
+      "alexa_ranking": 2717,
+      "phone": "+1 212-346-9333",
+      "linkedin_uid": "610087",
+      "founded_year": 1984,
+      "publicly_traded_symbol": null,
+      "publicly_traded_exchange": null,
+      "logo_url": "https://zenprospect-production.s3.amazonaws.com/uploads/pictures/68e4e8b9f1dff900014ee156/picture",
+      "crunchbase_url": null,
+      "primary_domain": "ted.com",
+      "sic_codes": [
+        "8299"
+      ],
+      "naics_codes": [
+        "81321"
+      ],
+      "sanitized_phone": "+12123469333",
+      "owned_by_organization_id": null,
+      "organization_revenue_printed": "45M",
+      "organization_revenue": 45000000.0,
+      "intent_strength": null,
+      "show_intent": true,
+      "has_intent_signal_account": false,
+      "intent_signal_account": null,
+      "organization_headcount_six_month_growth": -0.00358974358974359,
+      "organization_headcount_twelve_month_growth": 0.05027027027027027,
+      "organization_headcount_twenty_four_month_growth": 0.1160252728317059
+    },
+    "website_text": "TED: Ideas change everything Ideas change everything WATCH TED Talks Browse the library of TED talks and speakers Playlists 100+ collections of TED Talks, for curious minds TED Series Go deeper into fascinating topics with original video series from TED TED-Ed videos Watch, share and create lessons with TED-Ed TEDx Talks Talks from independently organized local events DISCOVER Topics Explore TED offerings by topic Podcasts Explore the TED Audio Collective Ideas Blog Our daily coverage of the world of ideas Newsletters Inspiration delivered straight to your inbox TED Games Innovative games that challenge you to think differently ATTEND Conferences Take part in our events: TED, TEDGlobal and more TEDx Events Find and attend local, independently organized events TED on Screen Experience TED from home TED Courses Learn from TED speakers who expand on their world-changing ideas PARTICIPATE Nominate Recommend speakers, TED Prize recipients, Fellows and more Organize a local TEDx Event Rules and resources to help you plan a local TEDx event TED-Ed Award-winning educational content and programs Translate Bring TED to the non-English speaking world TED Fellows Join or support innovators from around the globe ABOUT Our Organization Our mission, history, team, and more Conferences TED Conferences, past, present, and future Programs & Initiatives Details about TED's world-changing initiatives Partner with TED Learn how you can partner with us TED Blog Updates from TED and highlights from our global community Type to search Explore TEDx TED Fellows TED Ed TED Translators TED Institute The Audacious Project TED@Work Podcasts TED Blog More ways to get TED Our community TED Speakers TED Fellows TED Translators TEDx Organizers TED Community Newsletters Get the latest talks Get a daily email featuring the latest talk, plus a quick mix of trending content. Subscribe By subscribing, you understand and agree that we will store, process and manage your personal information according to our Privacy Policy Follow TED Download the TED App Download_on_the_App_Store_Badge_US-UK_RGB_blk_4SVG_092917 Download the TED App Download_on_the_App_Store_Badge_US-UK_RGB_blk_4SVG_092917 TED Talks Usage Policy Privacy Policy Advertising / Partnership TED.com Terms of Use Jobs Press Help Privacy Preferences © TED Conferences, LLC. All rights reserved.",
+    "personalized_message": "Subject: Enhance Your TED Experience with Innovative Computer Hardware\n\nHi TED Team,\n\nI'm reaching out to introduce you to our cutting-edge computer hardware solutions that could further elevate the impactful experiences you provide through TED Talks and events.\n\nAs a leader in disseminating groundbreaking ideas, we understand that having reliable, high-performance technology is crucial for seamlessly delivering content and engaging audiences. Our hardware options are designed for high-demand environments, ensuring smooth streaming, interactive presentations, and efficient collaboration among speakers and organizers.\n\nWhether you're looking to upgrade your conference setups, enhance your digital media production capabilities, or streamline content distribution, we can tailor"
+  }
+]
